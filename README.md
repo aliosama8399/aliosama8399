@@ -1,9 +1,19 @@
-- 👋 Hi, I’m @aliosama8399
-- 👀 I’m interested in Laravel & Deep Laearning using GAN and CNN
-- 💞️ I’m looking to collaborate on any project about helthcare or entertainment
-- 📫 How to reach me aliosama8399@gmail.com 
+# Ali Osama
 
-<!---
-aliosama8399/aliosama8399 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+AI engineer in Cairo. I build Gen AI systems end to end: retrieval pipelines, LLM serving, computer vision on live video, and the infrastructure that keeps them running.
+
+Most of my work falls into three buckets:
+
+- **Gen AI and RAG**: hybrid retrieval, reranking, citation-grounded answers, multi-provider LLM serving
+- **Computer vision**: detection and tracking on video, activity classification, real-time monitoring
+- **ML systems**: containerized services, streaming pipelines, evaluation, dashboards
+
+
+## Stack
+
+Python · PyTorch · YOLO · ViT / DETR · GNNs · vLLM · BentoML · Qdrant · FAISS · Neo4j · PostgreSQL · Kafka · FastAPI · Streamlit · Docker · Langfuse · Ragas
+
+## Reach me
+
+- Email: aliosama8399@gmail.com
+- LinkedIn: [linkedin.com/in/aliosama99](https://linkedin.com/in/aliosama99)
